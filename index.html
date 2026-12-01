@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>링크가드 설치 안내</title>
+<style>
+  :root { --blue:#1565C0; --red:#C62828; --green:#2E7D32; --bg:#F5F7FA; --ink:#1F2933; --muted:#5F6B7A; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         background:var(--bg); color:var(--ink); font-size:17px; line-height:1.6; }
+  header { background:var(--blue); color:#fff; padding:28px 20px 22px; text-align:center; }
+  header h1 { margin:6px 0 4px; font-size:28px; }
+  header p { margin:0; opacity:.9; font-size:15px; }
+  .shield { width:56px; height:56px; }
+  main { max-width:620px; margin:0 auto; padding:16px; }
+  .card { background:#fff; border-radius:14px; padding:18px 18px 14px; margin:14px 0; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .warn { border-left:6px solid var(--red); background:#FFF5F5; }
+  .warn b { color:var(--red); }
+  h2 { font-size:20px; margin:0 0 10px; display:flex; align-items:center; gap:10px; }
+  .num { flex:none; width:32px; height:32px; border-radius:50%; background:var(--blue); color:#fff;
+         display:inline-flex; align-items:center; justify-content:center; font-size:17px; }
+  .num.red { background:var(--red); }
+  ol, ul { padding-left:22px; margin:6px 0; }
+  li { margin:6px 0; }
+  .path { background:#EEF3FB; border-radius:8px; padding:8px 10px; font-weight:600; margin:8px 0; }
+  .btn { display:block; text-align:center; background:var(--green); color:#fff; text-decoration:none;
+         font-size:20px; font-weight:700; padding:16px; border-radius:12px; margin:12px 0 6px; }
+  .small { font-size:14px; color:var(--muted); }
+  details { background:#fff; border-radius:12px; padding:12px 16px; margin:10px 0; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  summary { font-weight:700; cursor:pointer; }
+  .qr { text-align:center; }
+  .qr img { width:200px; height:200px; image-rendering:pixelated; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:20px; }
+</style>
+</head>
+<body>
+
+<header>
+  <svg class="shield" viewBox="0 0 108 108" aria-hidden="true">
+    <path fill="#fff" d="M54,28 L75,36 L75,52 C75,65 66,75 54,80 C42,75 33,65 33,52 L33,36 Z"/>
+    <path d="M44,54 L51,61 L65,46" fill="none" stroke="#1565C0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <h1>링크가드</h1>
+  <p>카톡·문자로 온 링크가 위험한지 알려주는 앱</p>
+</header>
+
+<main>
+
+  <div class="card warn">
+    <b>⚠️ 먼저 읽어 주세요</b><br>
+    이 앱은 지인끼리 쓰려고 직접 만든 앱이라 플레이 스토어에 없어요. 그래서 설치할 때 폰의 보호 기능을 <b>잠깐</b> 꺼야 해요.<br><br>
+    <b>이 페이지는 제가 직접 QR이나 링크를 보내 준 경우에만 사용하세요.</b>
+    모르는 사람이 "앱을 설치하라"며 보낸 링크는 절대 누르지 마세요. 그게 바로 스미싱 수법이에요.
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span>앱 파일 받기</h2>
+    <a class="btn" href="LinkGuard.apk" download>📥 링크가드 다운로드</a>
+    <p class="small" style="text-align:center">최신 버전 1.0 · 약 90KB · 안드로이드 8.0 이상 (아이폰은 안 돼요)</p>
+    <ul>
+      <li>"<b>이 파일은 위험할 수 있습니다</b>"라고 나오면 <b>그래도 다운로드</b>를 눌러요. 앱 파일이면 항상 나오는 안내예요.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>보호 기능 잠깐 끄기</h2>
+    <p>안 끄면 "<b>기기 보호를 위해 앱 차단됨</b>"이 나오면서 설치가 안 돼요.</p>
+    <p><b>① 삼성폰만:</b> 보안 위험 자동 차단 끄기</p>
+    <div class="path">설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단 → 끄기</div>
+    <p><b>② 모든 폰:</b> Play 프로텍트 앱 검사 끄기</p>
+    <div class="path">Play 스토어 → 오른쪽 위 내 사진 → Play 프로텍트 → 오른쪽 위 ⚙ → "Play 프로텍트로 앱 검사" 끄기</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>설치하기</h2>
+    <ol>
+      <li>다운로드 완료 알림을 누르거나, <b>내 파일 → 다운로드</b>에서 <b>LinkGuard.apk</b>를 눌러요.</li>
+      <li>"<b>출처를 알 수 없는 앱</b>"이 나오면 <b>설정</b> → <b>이 출처 허용</b> 켜기 → 뒤로 가기</li>
+      <li><b>설치</b>를 눌러요. 다 되면 <b>열기</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card warn">
+    <h2><span class="num red">4</span>꼭! 다시 켜기</h2>
+    <p>설치가 끝나면 <b>2번에서 끈 것들을 바로 다시 켜 주세요.</b> 꺼 둔 채로 두면 진짜 나쁜 앱도 막아주지 못해요.</p>
+    <ul>
+      <li>보안 위험 자동 차단 → <b>켜기</b> (삼성폰)</li>
+      <li>Play 프로텍트로 앱 검사 → <b>켜기</b></li>
+      <li>3번에서 켠 "이 출처 허용" → <b>끄기</b><br>
+        <span class="small">설정 → 애플리케이션 → 오른쪽 위 ⋮ → 특별한 접근 → 출처를 알 수 없는 앱 설치</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span>사용하기</h2>
+    <ul>
+      <li><b>문자:</b> 메시지 길게 누르기 → 공유 → <b>링크가드로 검사</b></li>
+      <li><b>카톡:</b> 메시지 길게 누르기 → 복사 → 링크가드 열기 (자동으로 검사해요)</li>
+      <li>결과는 🟢 위험 신호 없음 · 🟡 주의 · 🔴 위험 으로 나와요.</li>
+    </ul>
+    <p><b>실시간 감시 (선택):</b> 첫 화면 위 스위치를 켜면 카톡·문자로 링크가 올 때 자동으로 검사해서 알려줘요.</p>
+    <ol>
+      <li>"알림 표시"를 물으면 <b>허용</b></li>
+      <li>"알림 접근" 화면에서 <b>링크가드 켜기</b></li>
+      <li>"<b>제한된 설정</b>"이라며 안 켜지면: 앱 안내 창의 <b>앱 정보 열기</b> → 오른쪽 위 ⋮ → <b>제한된 설정 허용</b> → 스위치 다시 켜기</li>
+    </ol>
+    <p class="small">메시지 내용은 폰 밖으로 보내지 않아요. 링크 주소만 검사해요.</p>
+  </div>
+
+  <details>
+    <summary>"기기 보호를 위해 앱 차단됨"이 나와요</summary>
+    <p>2번의 <b>Play 프로텍트 앱 검사 끄기</b>를 하고 다시 설치해 보세요. 알림을 읽는 기능 때문에 구글이 막는 거예요. 설치 후에는 꼭 다시 켜 주세요.</p>
+  </details>
+  <details>
+    <summary>"앱이 설치되지 않음"이 나와요</summary>
+    <p>예전에 받은 링크가드가 있으면 그 앱을 <b>삭제</b>한 다음 다시 설치해 보세요.</p>
+  </details>
+  <details>
+    <summary>새 버전이 나오면요?</summary>
+    <p>이 페이지에서 똑같이 다운로드해서 설치하면 돼요. 설정은 그대로 남아요. (2~4번 과정은 똑같이 해야 해요)</p>
+  </details>
+  <details>
+    <summary>링크가드로 이 다운로드 주소를 검사하면 🔴가 나와요</summary>
+    <p>맞아요. 앱 파일(.apk)을 바로 받는 주소는 스미싱에 많이 쓰여서 링크가드가 위험으로 표시해요. 이 페이지는 제가 직접 알려준 경우에만 쓰세요.</p>
+  </details>
+
+  <div class="card qr">
+    <p style="margin-top:0"><b>다른 사람에게 이 페이지 알려주기</b></p>
+    <img src="qr.png" alt="이 페이지 QR 코드">
+    <p class="small">휴대폰 카메라로 찍으면 이 페이지가 열려요</p>
+  </div>
+
+</main>
+
+<footer>링크가드 · 지인 배포용</footer>
+</body>
+</html>
